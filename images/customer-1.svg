@@ -1,0 +1,30 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="100" fill="#f3f4f6" />
+  
+  <!-- Person silhouette -->
+  <g transform="translate(50, 40)">
+    <!-- Head -->
+    <circle cx="50" cy="40" r="30" fill="#fcd34d" stroke="#d97706" stroke-width="2" />
+    
+    <!-- Hair -->
+    <path d="M30,30 Q40,10 50,10 Q60,10 70,30" fill="#7c2d12" />
+    <path d="M20,40 Q30,20 50,15 Q70,20 80,40" fill="#7c2d12" />
+    
+    <!-- Face features -->
+    <circle cx="40" cy="35" r="3" fill="#1f2937" /> <!-- Left eye -->
+    <circle cx="60" cy="35" r="3" fill="#1f2937" /> <!-- Right eye -->
+    <path d="M45,50 Q50,55 55,50" stroke="#1f2937" stroke-width="2" fill="none" /> <!-- Smile -->
+    
+    <!-- Shoulders/upper body -->
+    <path d="M20,80 Q50,70 80,80 L80,120 L20,120 Z" fill="#4d7c0f" />
+  </g>
+  
+  <!-- Decorative elements -->
+  <g opacity="0.1">
+    <circle cx="30" cy="30" r="10" fill="#4d7c0f" />
+    <circle cx="170" cy="30" r="10" fill="#4d7c0f" />
+    <circle cx="30" cy="170" r="10" fill="#4d7c0f" />
+    <circle cx="170" cy="170" r="10" fill="#4d7c0f" />
+  </g>
+</svg>

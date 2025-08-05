@@ -1,0 +1,193 @@
+/* Custom styles for Tea House website */
+
+/* Custom font import (optional) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Base styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    color: #1f2937;
+}
+
+/* Hero section overlay */
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Fix for SVG images */
+.object-contain {
+    object-fit: contain;
+    background-color: #f0f9e8;
+    padding: 1rem;
+}
+
+/* Custom animations */
+.hover-scale {
+    transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4d7c0f;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #3f6212;
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom focus styles */
+.focus-visible:focus {
+    outline: 2px solid #4d7c0f;
+    outline-offset: 2px;
+}
+
+/* Product card hover effect */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    h1 {
+        font-size: 2.25rem;
+    }
+    
+    h2 {
+        font-size: 1.875rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .container {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+    
+    h1 {
+        font-size: 1.875rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    .py-32 {
+        padding-top: 6rem;
+        padding-bottom: 6rem;
+    }
+}
+
+/* Active navigation link */
+.nav-link.active {
+    color: #4d7c0f;
+    font-weight: 600;
+}
+
+/* Custom button styles */
+.btn-primary {
+    background-color: #4d7c0f;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.btn-primary:hover {
+    background-color: #3f6212;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid #4d7c0f;
+    color: #4d7c0f;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.btn-secondary:hover {
+    background-color: #4d7c0f;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Category tabs active state */
+.category-tab.active {
+    background-color: #4d7c0f;
+    color: white;
+}
+
+/* Enhanced product card styles */
+.product-card .bg-gray-50 {
+    border: 1px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover .bg-gray-50 {
+    border-color: #4d7c0f;
+    transform: translateY(-5px);
+}
+
+/* Badge styles */
+.text-xs.font-semibold.uppercase {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    letter-spacing: 0.05em;
+}
+
+.text-xs.font-semibold.text-green-700 {
+    background-color: rgba(77, 124, 15, 0.1);
+}
+
+.text-xs.font-semibold.text-amber-600 {
+    background-color: rgba(217, 119, 6, 0.1);
+}
+
+/* Testimonial card enhancements */
+.bg-white.p-8.rounded-lg.shadow-sm {
+    transition: all 0.3s ease;
+    border: 1px solid #e5e7eb;
+}
+
+.bg-white.p-8.rounded-lg.shadow-sm:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border-color: #4d7c0f;
+}
